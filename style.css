@@ -139,6 +139,22 @@ body {
   border: none;
 }
 
+.flyer {
+  position: relative;
+  max-width: 475px;
+  width: 100%;
+  height: auto;
+  display: block;
+  margin: 40px auto 20px;
+  /* background-color: red; */
+}
+
+.flyer img {
+  height: 100%;
+  width: 100%;
+  border: none;
+}
+
 #headImgWho,
 #headImgWho img {
   position: relative;
